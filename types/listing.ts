@@ -1,0 +1,20 @@
+export type Listing = {
+  id: string;
+  title: string;
+  description: string;
+  price: string;
+  category: string;
+  images: string[];
+  location: string;
+  createdAt: string;
+  updatedAt?: string;
+  sellerName: string;
+  sellerRating: number;
+  ownerId: string;
+  status: "draft" | "active" | "reported" | "hidden" | "removed";
+  condition?: "new" | "like_new" | "used";
+  brand?: string;
+  availability?: "ready_to_ship" | "pickup";
+  shippingAvailable?: boolean;
+  subcategory?: string;
+};
